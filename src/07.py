@@ -8,14 +8,6 @@ day = 7
 data = Path(f"inputs/day{day:02d}.txt").read_text().strip().split("\n")
 
 
-def find_between(arr):
-    a = arr[0]
-    b = arr[1]
-    x = (a[0] + b[0]) / 2
-    y = (a[1] + b[1]) / 2
-    return (x, y)
-
-
 relevant = {}
 instructions = []
 nodes = set()
